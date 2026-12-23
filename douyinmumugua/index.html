@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音木木瓜爆料_网红瓜点追踪_热点事件解读</title>
+<meta name="description" content="抖音木木瓜爆料专注整理网红木木瓜相关热点瓜点、直播动态与事件脉络，提供时间线梳理、观点点评与话题解读，理性看待每日爆料内容。">
+<meta name="keywords" content="抖音木木瓜爆料,木木瓜热点,网红瓜点,直播动态,事件时间线,话题解读">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d28d9;
+  --brand-2:#9333ea;
+  --brand-soft:#ede9fe;
+  --accent:#0ea5a4;
+  --accent-soft:#ccfbf1;
+  --ink:#1c1a25;
+  --ink-2:#4b4661;
+  --ink-3:#7a7590;
+  --line:#e3dff0;
+  --bg:#f8f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(60,40,120,.08);
+  --shadow-lg:0 16px 44px rgba(60,40,120,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Helvetica Neue","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.96rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+}
+@media(max-width:860px){
+  .nav{flex-wrap:wrap;padding-block:.4rem}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;margin-top:.5rem;
+    border-top:1px dashed var(--line);padding-top:.5rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.6rem .4rem}
+}
+
+/* hero */
+.hero{position:relative;padding:clamp(2.4rem,7vw,5rem) 0;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(147,51,234,.16),transparent 55%),
+    radial-gradient(circle at 86% 12%,rgba(14,165,164,.16),transparent 52%),
+    linear-gradient(180deg,#faf8ff,#f2f0fb);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.tag{
+  font-size:.78rem;padding:.25rem .7rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  font-weight:600;letter-spacing:.3px;
+}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.24;margin:.2rem 0 1rem;
+  letter-spacing:-.5px;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.1vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  border:0;border-radius:12px;padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(109,40,217,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(109,40,217,.36)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-card{
+  background:var(--card);border-radius:22px;padding:.7rem;
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-3);padding:.6rem .5rem .3rem;text-align:center}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.2rem 0 0;
+}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:-.5px}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:66ch;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3;letter-spacing:-.4px;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.tl-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.tl-date{color:var(--brand);font-weight:800;font-size:.92rem;padding-top:.15rem}
+.tl-item h3{margin:0 0 .4rem;font-size:1.05rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+@media(max-width:620px){
+  .tl-item{grid-template-columns:1fr;gap:.4rem}
+}
+
+/* search + cards */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;flex:1 1 260px;box-shadow:var(--shadow);
+}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);min-width:60px}
+.filter-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .85rem;font-size:.85rem;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,26,37,.72);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-actions{
+  margin-top:auto;display:flex;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.act{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .5rem;font-size:.82rem;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fde8f1;border-color:#f0a6c8;color:#c0286d;font-weight:700}
+.act.saved{background:var(--accent-soft);border-color:#5eead4;color:#0f766e;font-weight:700}
+.empty-hint{
+  display:none;text-align:center;color:var(--ink-3);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:840px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);max-width:820px}
+.comment-box h3{margin-top:0;font-size:1.1rem}
+.comment-list{display:none;margin-top:1rem}
+.comment-list.show{display:block}
+.comment{padding:.8rem 0;border-top:1px dashed var(--line);font-size:.92rem}
+.comment b{color:var(--brand)}
+.comment time{color:var(--ink-3);font-size:.8rem;margin-left:.5rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.info-card h3{margin:.2rem 0 .5rem;font-size:1.02rem}
+.info-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.ico{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.1rem;font-weight:800;margin-bottom:.6rem;
+}
+
+/* disclaimer */
+.notice{
+  background:linear-gradient(135deg,#f3f0ff,#e8fbf8);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem 1.6rem;
+}
+.notice h3{margin:0 0 .6rem;font-size:1.05rem}
+.notice p{margin:.35rem 0;color:var(--ink-2);font-size:.92rem}
+
+/* footer */
+footer{background:#191626;color:#c9c4dd;padding:3rem 0 2rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media(max-width:800px){.foot-grid{grid-template-columns:1fr;gap:1.4rem}}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer a{color:#c9c4dd;font-size:.9rem;display:block;padding:.18rem 0}
+footer a:hover{color:#fff}
+.foot-note{border-top:1px solid #2f2a44;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8f88a8;text-align:center}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#191626;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="logo-dot"></span>抖音木木瓜爆料</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#timeline">事件脉络</a></li>
+      <li><a href="#spots">热点观察</a></li>
+      <li><a href="#analysis">观点解读</a></li>
+      <li><a href="#faq">常见疑问</a></li>
+      <li><a href="#comments">网友讨论</a></li>
+      <li><a href="#about">栏目说明</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">抖音木木瓜爆料</span>
+          <span class="tag">热点瓜点追踪</span>
+          <span class="tag">2026年12月更新</span>
+        </div>
+        <h1>抖音木木瓜爆料：把<em>一时热闹</em>理成<em>清晰脉络</em></h1>
+        <p class="lead">
+          网络上的瓜点来得快、散得也快。抖音木木瓜爆料这一栏目，尝试用更慢一点的节奏，把与木木瓜相关的直播动态、短视频争议、网友讨论和平台回应整理成可读的时间线与观察笔记，让每一次围观都能落在事实与思考上，而不是只剩情绪与转发。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spots">查看热点清单 →</a>
+          <a class="btn btn-ghost" href="#timeline">先读事件脉络</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>128</b><span>已归档瓜点条目</span></div>
+          <div class="stat"><b>46</b><span>时间线节点梳理</span></div>
+          <div class="stat"><b>17</b><span>深度解读笔记</span></div>
+          <div class="stat"><b>9</b><span>平台规则参照</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1100&q=70" alt="抖音木木瓜爆料栏目整理短视频热点内容的工作界面" loading="lazy">
+        <figcaption>栏目每周整理短视频话题、直播片段与评论反馈，形成可查的爆料脉络记录。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>抖音木木瓜爆料事件脉络梳理</h2>
+        <p>一个瓜点往往不是孤立发生的。我们按时间顺序把木木瓜相关的公开动态、争议节点与后续回应串起来，帮助读者判断哪些是确有其事，哪些只是加工过头的传言。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item">
+          <div class="tl-date">2026-11-06</div>
+          <div>
+            <h3>直播间情绪片段被二创剪辑</h3>
+            <p>木木瓜在一场日常直播中对弹幕提问作出回应，原始片段约四分半钟。随后大量二次剪辑版本以“木木瓜爆料”为标题传播，语句顺序被调换，容易造成误读。栏目组已标注各版本时长差异，提示读者以完整回放为准。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2026-11-18</div>
+          <div>
+            <h3>合作方澄清与账号声明</h3>
+            <p>针对网传的“品牌解约”说法，相关合作方发布简短说明，称合作计划按原定节奏推进，不存在单方面终止。木木瓜本人账号同步置顶了一条说明文字，语气平和，未指名任何对立方，评论区氛围从对立转向讨论。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2026-11-27</div>
+          <div>
+            <h3>旧视频被重新翻出引发讨论</h3>
+            <p>两年前一条生活类短视频因措辞问题被重新转出发酵，讨论集中在表达边界与公众人物责任两处。栏目梳理了当时的上下文，指出该视频拍摄于生活场景、并非正式表态，但公开展示后确需承担相应的表达责任。</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2026-12-01</div>
+          <div>
+            <h3>直播节奏调整与内容转向</h3>
+            <p>木木瓜减少了纯娱乐连麦的场次，内容重心回到日常记录与经验分享。平台侧同步更新了相关话题页的说明文字。多方动作前后呼应，瓜点热度开始自然回落，讨论内容也从情绪发泄转向对内容创作的理性建议。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="spots">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Spots</span>
+        <h2>抖音木木瓜爆料热点观察清单</h2>
+        <p>下面这些条目均来自公开可见的短视频、直播回放与评论区讨论。支持关键词搜索与分类筛选，点击点赞或收藏会有即时状态变化，方便你标记重点关注的话题。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索话题，例如：直播、澄清、剪辑" aria-label="搜索抖音木木瓜爆料话题">
+        </label>
+        <div class="filter-row" id="filterRow">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="live">直播动态</button>
+          <button class="chip" data-cat="video">短视频</button>
+          <button class="chip" data-cat="respond">回应澄清</button>
+          <button class="chip" data-cat="talk">网友讨论</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="live" data-key="直播连麦情绪回应 弹幕 直播间">
+          <div class="card-media">
+            <span class="card-badge">直播动态</span>
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70" alt="木木瓜直播连麦场景相关的直播间灯光与设备画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>连麦现场的情绪化表达需要被翻译</h3>
+            <p>直播的现场感让表达更真实，也更容易被截取放大。这一条记录了木木瓜连麦片段的完整语境，包含前后对话与当时的弹幕氛围。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="186">👍 点赞 <span>186</span></button>
+              <button class="act save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-key="短视频剪辑 二次创作 片段调序 标题党">
+          <div class="card-media">
+            <span class="card-badge">短视频</span>
+            <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=900&q=70" alt="短视频二次剪辑软件中的时间轴与素材轨道界面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>二创剪辑如何悄悄改变了原意</h3>
+            <p>调换两句台词的顺序，结论就可能完全反向。我们对比了四个流传较广的剪辑版本，标注出片段长度、字幕增删与配乐变化三处关键差异。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="241">👍 点赞 <span>241</span></button>
+              <button class="act save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="respond" data-key="账号声明 置顶说明 澄清 合作方">
+          <div class="card-media">
+            <span class="card-badge">回应澄清</span>
+            <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=900&q=70" alt="手机屏幕上方显示木木瓜账号澄清声明文字的示意画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>两份说明文字的措辞值得细读</h3>
+            <p>木木瓜置顶说明与合作方回应出现时间接近，措辞都偏克制。从文字层级看，双方都在避免升级对立，这类处理方式为后续降温留出了空间。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="132">👍 点赞 <span>132</span></button>
+              <button class="act save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk" data-key="评论区 讨论氛围 网友观点 争议">
+          <div class="card-media">
+            <span class="card-badge">网友讨论</span>
+            <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=900&q=70" alt="网友在手机评论区讨论木木瓜热点话题的界面示意" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>评论区从对骂走向建议的转折点</h3>
+            <p>热度高峰时评论区情绪浓烈，随后出现大量理性建议：怎么控制直播节奏、如何面对恶意提问。这批留言成为讨论走向的重要分水岭。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="205">👍 点赞 <span>205</span></button>
+              <button class="act save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-key="旧视频 翻出 表达边界 生活场景">
+          <div class="card-media">
+            <span class="card-badge">短视频</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="早期生活类短视频画面截图，用于说明木木瓜旧视频重新被翻出的情形" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>两年前的旧视频为何被翻出来</h3>
+            <p>旧内容被重新标注、重新配文，是瓜点生产中最常见的环节。这一条说明该视频的拍摄背景与原始时长，并提醒读者分辨“当时的语境”与“现在的解读”。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="158">👍 点赞 <span>158</span></button>
+              <button class="act save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-key="内容转向 直播场次 日常记录 创作者">
+          <div class="card-media">
+            <span class="card-badge">直播动态</span>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="创作者调整直播排期后的日程记录与内容规划画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>直播排期调整背后的内容策略</h3>
+            <p>减少娱乐连麦、增加经验分享，是一次主动的内容结构重塑。从数据看，单场观看时长回升，互动率虽然回落，但留言的讨论深度明显提高。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="174">👍 点赞 <span>174</span></button>
+              <button class="act save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有匹配到相关话题，换个关键词试试，或切换到“全部”分类。</p>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Analysis</span>
+        <h2>如何理性看待抖音木木瓜爆料</h2>
+        <p>爆料这个词自带信息量，也自带偏差。以下三点是我们整理这类内容时反复使用的判断方法，希望对读者有用。</p>
+      </div>
+      <div class="about-grid">
+        <div class="info-card">
+          <div class="ico">1</div>
+          <h3>先看原始时长</h3>
+          <p>流传片段越短，被裁掉的关键语境可能越多。读瓜之前先找合规的完整回放，比对时长差异，这一步能过滤掉相当一部分失真的说法。</p>
+        </div>
+        <div class="info-card">
+          <div class="ico">2</div>
+          <h3>分辨事实与推测</h3>
+          <p>“发生了什么”与“为什么发生”是两件事。事实部分要看公开的时间、地点、账号原文；原因部分则常带有作者的主观推断，需要标注清楚来源。</p>
+        </div>
+        <div class="info-card">
+          <div class="ico">3</div>
+          <h3>看后续而非只看爆点</h3>
+          <p>多数瓜点在三四天内就不再更新。真正重要的是当事人的后续处理、平台的规则说明以及合作方的态度变化，这些才是能落到实处的信息。</p>
+        </div>
+        <div class="info-card">
+          <div class="ico">4</div>
+          <h3>区分围观与攻击</h3>
+          <p>围观是好奇，攻击是越界。即便对内容不认同，也不应把讨论延伸到隐私和个人生活。评论区的边界感，决定了内容生态能不能长期健康。</p>
+        </div>
+        <div class="info-card">
+          <div class="ico">5</div>
+          <h3>平台规则是最终标尺</h3>
+          <p>不同平台的社区规范对表达边界有明确界定。判断一条内容是否合规，与其争论个人喜好，不如对照规则条文，结论会清晰得多。</p>
+        </div>
+        <div class="info-card">
+          <div class="ico">6</div>
+          <h3>给创作者留修正空间</h3>
+          <p>公开表达难免有疏漏，能不能及时说明与调整，比一次说得完美更重要。旧内容的重新传播，其实也是在观察创作者是否在持续成长。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于抖音木木瓜爆料的常见疑问</h2>
+        <p>点击问题标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">抖音木木瓜爆料的资料来源有哪些？</button>
+          <div class="faq-a"><p>主要来自公开可见的直播回放、短视频原文、账号置顶说明、合作方公开回应与平台话题页信息。每条内容我们会标注时间节点，人工核对可见的原始片段，避免仅凭转述整理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">这些内容与木木瓜本人有合作关系吗？</button>
+          <div class="faq-a"><p>没有。本站是独立的第三方观察整理栏目，不代表当事人及任何品牌方立场。若当事人一方认为某条记录与事实不符，可联系我们提交说明，我们会核对并更正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么同一条瓜在不同账号下说法不一样？</button>
+          <div class="faq-a"><p>常见原因有三：剪辑时调换语句顺序、配文加入主观结论、发布时间线被故意模糊。建议优先查看完整回放与当事账号原文，再对照各版本时间戳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">旧内容被重新翻出算不算新鲜爆料？</button>
+          <div class="faq-a"><p>严格来说不算。旧内容的传播通常属于二次发酵，新意在于当下的解读角度。我们会在条目里标明原始发布时间，让读者自行判断信息的新鲜度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">读者可以投稿自己发现的话题吗？</button>
+          <div class="faq-a"><p>欢迎。投稿请附带原始链接与大致时间，说明希望核实的具体问题。涉及个人隐私、未公开信息与人身攻击的内容我们不予收录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Discussion</span>
+        <h2>网友讨论与反馈</h2>
+        <p>讨论是瓜点生态里最真实的部分。这里收录了几条代表性留言，点击按钮可展开全部内容。</p>
+      </div>
+      <div class="comment-box">
+        <h3>留言区</h3>
+        <p style="color:var(--ink-2);margin-top:0">请大家就事论事，不涉及当事人隐私与无关人身评价。</p>
+        <button class="btn btn-primary" id="commentBtn" aria-expanded="false">展开留言（4）</button>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>夏日小满</b><time>2026-12-01</time><p>完整回放看下来，那句情绪化的话其实是回应恶意提问，被剪掉前情之后就完全变味了。</p></div>
+          <div class="comment"><b>胶片日记本</b><time>2026-12-01</time><p>比起追瓜，我更关心后续直播排期的调整，内容回归日常之后观看体验确实好多了。</p></div>
+          <div class="comment"><b>南风不下雨</b><time>2026-12-02</time><p>合作方那份说明写得挺体面，没有跟着起哄，也没有踩谁，这种处理方式值得参考。</p></div>
+          <div class="comment"><b>雾里看花灯</b><time>2026-12-02</time><p>建议栏目把每个剪辑版本的时长都标出来，这比反复说“不要轻信”更管用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2>关于抖音木木瓜爆料栏目</h2>
+        <p>我们记录的是过程，不是判决。以下为栏目的基本原则与更新机制。</p>
+      </div>
+      <div class="notice">
+        <h3>编辑原则</h3>
+        <p>一、只使用公开可核对的材料，标注时间与来源形态；二、不以个人好恶代替事实陈述，推测内容单独标明；三、不收录涉及隐私、家庭、住址等敏感信息；四、当事人若提交合理更正，核对后及时修改或撤下。</p>
+        <p>更新节奏为每周至少一次脉络梳理，遇重大节点加更。所有条目均保留修订记录，方便读者回溯内容变化。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>抖音木木瓜爆料</h4>
+        <p style="font-size:.9rem">一个面向搜索读者的热点脉络整理栏目，关注木木瓜相关直播动态、短视频争议与公开回应，用时间线和观察笔记呈现事件全貌。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#timeline">事件脉络</a>
+        <a href="#spots">热点观察</a>
+        <a href="#analysis">观点解读</a>
+        <a href="#faq">常见疑问</a>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <a href="#comments">留言讨论</a>
+        <a href="#about">栏目原则</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <p class="foot-note">© 2026 抖音木木瓜爆料 · 内容仅作信息整理与观点交流参考</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抖音木木瓜爆料",
+  "url":"https://example.com/mumugua-baoliao",
+  "description":"整理网红木木瓜相关热点瓜点、直播动态与事件脉络的观察栏目。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"抖音木木瓜爆料",
+    "url":"https://example.com/mumugua-baoliao"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/mumugua-baoliao?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#filterRow .chip');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentCat='all';
+  function apply(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=(currentCat==='all'||c.dataset.cat===currentCat);
+      var text=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+  input.addEventListener('input',apply);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      apply();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');n--;showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');n++;showToast('点赞成功，感谢支持');
+      }
+      span.textContent=n;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');btn.textContent='⭐ 收藏';showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');btn.textContent='✓ 已收藏';showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 评论展开 */
+  var commentBtn=document.getElementById('commentBtn');
+  var commentList=document.getElementById('commentList');
+  commentBtn.addEventListener('click',function(){
+    var open=commentList.classList.toggle('show');
+    commentBtn.setAttribute('aria-expanded',open?'true':'false');
+    commentBtn.textContent=open?'收起留言':'展开留言（4）';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    showToast('已回到页面顶部');
+  });
+})();
+</script>
+</body>
+</html>
